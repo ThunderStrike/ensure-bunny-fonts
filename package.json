@@ -1,0 +1,36 @@
+{
+  "name": "ensure-bunny-fonts",
+  "version": "0.1.0",
+  "description": "Audit and rewrite Google Fonts URLs to use Bunny Fonts",
+  "type": "module",
+  "bin": {
+    "ensure-bunny-fonts": "./bin/ensure-bunny-fonts.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/ensure-bunny-fonts.mjs",
+    "check": "node bin/ensure-bunny-fonts.mjs --check",
+    "fix": "node bin/ensure-bunny-fonts.mjs --write",
+    "test:smoke": "node bin/ensure-bunny-fonts.mjs --root ./examples/sample-project",
+    "test": "node --test"
+  },
+  "keywords": [
+    "bunny-fonts",
+    "bunny",
+    "google-fonts",
+    "fonts",
+    "privacy",
+    "gdpr",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
